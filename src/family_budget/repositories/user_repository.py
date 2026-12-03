@@ -1,7 +1,7 @@
 from database.database import get_connection
 from models.user import User
 
-_COLUMNS = "user_id, login, password_hash, username, email, role, created_at"
+_COLUMNS = "user_id, login, password_hash, username, role"
 
 
 def _map(row) -> User:

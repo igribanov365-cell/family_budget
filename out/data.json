@@ -2,103 +2,59 @@
   {
     "transaction_id": 1,
     "amount": 80000.0,
-    "transaction_date": "2023-10-01",
-    "description": "Зарплата папы",
+    "transaction_date": "2025-10-01 10:00:00",
+    "payment_method": "Карта",
+    "description": "Аванс",
     "category": {
       "category_id": 1,
+      "parent_id": null,
       "name": "Зарплата",
-      "type": "Доход"
+      "type": "Доход",
+      "color": "#00FF00"
+    },
+    "account": {
+      "account_id": 1,
+      "user_id": 1,
+      "name": "Зарплатная карта",
+      "balance": 150000.0,
+      "currency": "RUB"
     },
     "user": {
       "user_id": 1,
+      "login": "papa",
       "username": "Папа",
-      "role": "Глава",
-      "login": "papa"
+      "email": "papa@mail.ru",
+      "role": "Глава семьи",
+      "created_at": "2026-12-03 07:29:28"
     }
   },
   {
     "transaction_id": 2,
-    "amount": 65000.0,
-    "transaction_date": "2023-10-01",
-    "description": "Зарплата мамы",
-    "category": {
-      "category_id": 1,
-      "name": "Зарплата",
-      "type": "Доход"
-    },
-    "user": {
-      "user_id": 2,
-      "username": "Мама",
-      "role": "Член семьи",
-      "login": "mama"
-    }
-  },
-  {
-    "transaction_id": 3,
-    "amount": 12000.0,
-    "transaction_date": "2023-10-05",
-    "description": "Пособие на ребенка",
-    "category": {
-      "category_id": 2,
-      "name": "Пособие",
-      "type": "Доход"
-    },
-    "user": {
-      "user_id": 2,
-      "username": "Мама",
-      "role": "Член семьи",
-      "login": "mama"
-    }
-  },
-  {
-    "transaction_id": 4,
-    "amount": 25000.0,
-    "transaction_date": "2023-10-06",
-    "description": "Продукты на месяц",
-    "category": {
-      "category_id": 3,
-      "name": "Продукты",
-      "type": "Расход"
-    },
-    "user": {
-      "user_id": 2,
-      "username": "Мама",
-      "role": "Член семьи",
-      "login": "mama"
-    }
-  },
-  {
-    "transaction_id": 5,
-    "amount": 8000.0,
-    "transaction_date": "2023-10-10",
-    "description": "Коммуналка",
+    "amount": 1500.0,
+    "transaction_date": "2025-10-10 18:30:00",
+    "payment_method": "Наличные",
+    "description": "Купила мясо на ужин",
     "category": {
       "category_id": 4,
-      "name": "Коммунальные услуги",
-      "type": "Расход"
+      "parent_id": 2,
+      "name": "Мясо и рыба",
+      "type": "Расход",
+      "color": "#FF8888"
+    },
+    "account": {
+      "account_id": 2,
+      "user_id": 2,
+      "name": "Наличные",
+      "balance": 5000.0,
+      "currency": "RUB"
     },
     "user": {
-      "user_id": 1,
-      "username": "Папа",
-      "role": "Глава",
-      "login": "papa"
-    }
-  },
-  {
-    "transaction_id": 6,
-    "amount": 5000.0,
-    "transaction_date": "2023-10-15",
-    "description": "Поход в кино",
-    "category": {
-      "category_id": 5,
-      "name": "Развлечения",
-      "type": "Расход"
-    },
-    "user": {
-      "user_id": 3,
-      "username": "Сын",
+      "user_id": 2,
+      "login": "mama",
+      "username": "Мама",
+      "email": "mama@mail.ru",
       "role": "Член семьи",
-      "login": "son"
+      "created_at": "2026-12-03 07:29:28"
     }
   }
 ]

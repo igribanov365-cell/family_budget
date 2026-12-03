@@ -4,7 +4,7 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 # schema.sql лежит в корне репозитория: src/family_budget/database -> ../../../schema.sql
-SCHEMA_PATH = BASE_DIR.parent.parent / "schema.sql"
+SCHEMA_PATH = Path(__file__).resolve().parent / "schema.sql"
 
 
 def _db_path() -> str:

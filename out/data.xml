@@ -3,103 +3,59 @@
     <transaction>
         <transaction_id>1</transaction_id>
         <amount>80000.0</amount>
-        <transaction_date>2023-10-01</transaction_date>
-        <description>Зарплата папы</description>
+        <transaction_date>2025-10-01 10:00:00</transaction_date>
+        <payment_method>Карта</payment_method>
+        <description>Аванс</description>
         <category>
             <category_id>1</category_id>
+            <parent_id />
             <name>Зарплата</name>
             <type>Доход</type>
+            <color>#00FF00</color>
         </category>
+        <account>
+            <account_id>1</account_id>
+            <user_id>1</user_id>
+            <name>Зарплатная карта</name>
+            <balance>150000.0</balance>
+            <currency>RUB</currency>
+        </account>
         <user>
             <user_id>1</user_id>
-            <username>Папа</username>
-            <role>Глава</role>
             <login>papa</login>
+            <username>Папа</username>
+            <email>papa@mail.ru</email>
+            <role>Глава семьи</role>
+            <created_at>2026-12-03 07:29:28</created_at>
         </user>
     </transaction>
     <transaction>
         <transaction_id>2</transaction_id>
-        <amount>65000.0</amount>
-        <transaction_date>2023-10-01</transaction_date>
-        <description>Зарплата мамы</description>
-        <category>
-            <category_id>1</category_id>
-            <name>Зарплата</name>
-            <type>Доход</type>
-        </category>
-        <user>
-            <user_id>2</user_id>
-            <username>Мама</username>
-            <role>Член семьи</role>
-            <login>mama</login>
-        </user>
-    </transaction>
-    <transaction>
-        <transaction_id>3</transaction_id>
-        <amount>12000.0</amount>
-        <transaction_date>2023-10-05</transaction_date>
-        <description>Пособие на ребенка</description>
-        <category>
-            <category_id>2</category_id>
-            <name>Пособие</name>
-            <type>Доход</type>
-        </category>
-        <user>
-            <user_id>2</user_id>
-            <username>Мама</username>
-            <role>Член семьи</role>
-            <login>mama</login>
-        </user>
-    </transaction>
-    <transaction>
-        <transaction_id>4</transaction_id>
-        <amount>25000.0</amount>
-        <transaction_date>2023-10-06</transaction_date>
-        <description>Продукты на месяц</description>
-        <category>
-            <category_id>3</category_id>
-            <name>Продукты</name>
-            <type>Расход</type>
-        </category>
-        <user>
-            <user_id>2</user_id>
-            <username>Мама</username>
-            <role>Член семьи</role>
-            <login>mama</login>
-        </user>
-    </transaction>
-    <transaction>
-        <transaction_id>5</transaction_id>
-        <amount>8000.0</amount>
-        <transaction_date>2023-10-10</transaction_date>
-        <description>Коммуналка</description>
+        <amount>1500.0</amount>
+        <transaction_date>2025-10-10 18:30:00</transaction_date>
+        <payment_method>Наличные</payment_method>
+        <description>Купила мясо на ужин</description>
         <category>
             <category_id>4</category_id>
-            <name>Коммунальные услуги</name>
+            <parent_id>2</parent_id>
+            <name>Мясо и рыба</name>
             <type>Расход</type>
+            <color>#FF8888</color>
         </category>
+        <account>
+            <account_id>2</account_id>
+            <user_id>2</user_id>
+            <name>Наличные</name>
+            <balance>5000.0</balance>
+            <currency>RUB</currency>
+        </account>
         <user>
-            <user_id>1</user_id>
-            <username>Папа</username>
-            <role>Глава</role>
-            <login>papa</login>
-        </user>
-    </transaction>
-    <transaction>
-        <transaction_id>6</transaction_id>
-        <amount>5000.0</amount>
-        <transaction_date>2023-10-15</transaction_date>
-        <description>Поход в кино</description>
-        <category>
-            <category_id>5</category_id>
-            <name>Развлечения</name>
-            <type>Расход</type>
-        </category>
-        <user>
-            <user_id>3</user_id>
-            <username>Сын</username>
+            <user_id>2</user_id>
+            <login>mama</login>
+            <username>Мама</username>
+            <email>mama@mail.ru</email>
             <role>Член семьи</role>
-            <login>son</login>
+            <created_at>2026-12-03 07:29:28</created_at>
         </user>
     </transaction>
 </transactions>

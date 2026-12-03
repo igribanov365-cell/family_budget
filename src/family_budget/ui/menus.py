@@ -63,8 +63,24 @@ def _add_account(user: User):
     print("Счёт добавлен")
 
 
+def _pick_account(user: User):
+    """Показывает счета и находит нужный по названию. Возвращает его ID или None."""
+    _show_accounts(user)
+    name = ask("Название счёта: ").strip()
+    if not name:
+        return None
+    accounts = account_service.get_accounts(user)
+    found = [a for a in accounts if a.name.lower() == name.lower()]
+    if not found:
+        print("Счёт с таким названием не найден")
+        return None
+    if len(found) > 1:
+        print("Найдено несколько счетов с таким названием")
+        return None
+    return found[0].account_id
+
 def _edit_account(user: User):
-    acc_id = ask_int("ID счёта: ")
+    acc_id = _pick_account(user)
     if acc_id is None:
         return
     name = ask("Новое название: ")
@@ -72,14 +88,12 @@ def _edit_account(user: User):
     account_service.update_account(user, acc_id, name, currency)
     print("Счёт обновлён")
 
-
 def _delete_account(user: User):
-    acc_id = ask_int("ID счёта: ")
+    acc_id = _pick_account(user)
     if acc_id is None:
         return
     account_service.delete_account(user, acc_id)
     print("Счёт удалён")
-
 
 def accounts_menu(user: User):
     _crud_menu("Счета", {
