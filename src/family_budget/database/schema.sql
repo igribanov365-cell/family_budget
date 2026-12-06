@@ -66,7 +66,7 @@ CREATE TABLE regular_payments (
 
 -- Хеши: папа (admin), мама (12345)
 INSERT INTO users (login, password_hash, username, email, role) VALUES 
-('papa', 'db22ceed088d9f07$6dc1de598d81657ff8d40ab7ca4b680239c922053d77079cefa74063c5f7ebd1', 'Папа', 'papa@mail.ru', 'Глава семьи'),
+('papa', 'db22ceed088d9f07$6dc1de598d81657ff8d40ab7ca4b680239c922053d77079cefa74063c5f7ebd1', 'Папа', 'papa@mail.ru', 'Глава'),
 ('mama', 'dbe71ef506f817e5$c35eba61a5d5a9a65e97a3241612097cc9e636722bdfa8e3d691c013e925c44a', 'Мама', 'mama@mail.ru', 'Член семьи');
 
 INSERT INTO accounts (user_id, name, balance) VALUES 
